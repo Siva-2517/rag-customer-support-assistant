@@ -1,0 +1,30 @@
+# ============================================
+# RAG Customer Support Assistant - Dependencies
+# ============================================
+
+# --- Core LangChain Framework ---
+langchain==0.3.25
+langchain-community==0.3.24
+langchain-google-genai==2.1.4
+langchain-chroma==0.2.4
+
+# --- LangGraph Workflow Engine ---
+langgraph==0.4.1
+
+# --- Vector Database ---
+chromadb>=1.0.9
+
+# --- Embeddings (local, free) ---
+sentence-transformers==4.1.0
+
+# --- PDF Processing ---
+pypdf==5.5.0
+
+# --- Web Interface ---
+streamlit==1.45.0
+
+# --- Environment Variables ---
+python-dotenv==1.1.0
+
+# --- PDF Generation for docs ---
+fpdf2==2.8.3

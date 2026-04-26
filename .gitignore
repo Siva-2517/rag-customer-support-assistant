@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+
+# Environment variables (contains API keys)
+.env
+
+# ChromaDB persisted data
+chroma_db/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated PDFs (re-generate with create_sample_kb.py)
+knowledge_base/*.pdf
+HLD.md
+LLD.md
+Technical_Documentation.md
