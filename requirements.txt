@@ -16,6 +16,7 @@ chromadb>=1.0.9
 
 # --- Embeddings (local, free) ---
 sentence-transformers==4.1.0
+langchain-huggingface==0.3.1
 
 # --- PDF Processing ---
 pypdf==5.5.0

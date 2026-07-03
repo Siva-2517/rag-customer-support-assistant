@@ -1,0 +1,10 @@
+venv/
+.git/
+__pycache__/
+*.pyc
+*.pyo
+.env
+chroma_db/
+.idea/
+.vscode/
+docs/

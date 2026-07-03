@@ -111,6 +111,30 @@ python create_sample_kb.py
 streamlit run app.py
 ```
 
+### Docker Setup
+
+```bash
+# 1. Create a .env file with your Gemini key
+copy .env.example .env
+# Edit .env and set GOOGLE_API_KEY
+
+# 2. Build the image
+docker compose build
+
+# 3. Start the app
+docker compose up
+
+# 4. Open the app in your browser
+# http://localhost:8501
+```
+
+What the container does:
+
+1. Installs Python dependencies from `requirements.txt`
+2. Generates `knowledge_base/customer_support_kb.pdf` if it is missing
+3. Starts Streamlit on port `8501`
+4. Persists ChromaDB data through the `chroma_db` volume
+
 ### Usage
 
 1. Open the Streamlit app in your browser (usually http://localhost:8501)
