@@ -1,4 +1,5 @@
 # RAG-Based Customer Support Assistant
+
 ## NovaTech Solutions — AI-Powered Support with LangGraph & HITL
 
 A production-style Retrieval-Augmented Generation (RAG) system that processes PDF knowledge bases, retrieves relevant information using embeddings, answers user queries contextually, uses graph-based workflow orchestration, routes responses based on intent, and supports Human-in-the-Loop (HITL) escalation.
@@ -44,15 +45,15 @@ ChromaDB          Google Gemini
 
 ## Tech Stack
 
-| Component | Technology | Purpose |
-|-----------|-----------|---------|
-| LLM | Google Gemini 2.0 Flash | Intent classification, response generation, confidence scoring |
-| Embeddings | HuggingFace all-MiniLM-L6-v2 | Local, free text-to-vector conversion |
-| Vector DB | ChromaDB | Persistent storage and similarity search |
-| Workflow | LangGraph | Graph-based workflow orchestration |
-| Framework | LangChain | LLM integration and document processing |
-| Frontend | Streamlit | Web-based chat interface |
-| PDF Processing | PyPDF | Document text extraction |
+| Component      | Technology                   | Purpose                                                        |
+| -------------- | ---------------------------- | -------------------------------------------------------------- |
+| LLM            | Google Gemini 2.0 Flash      | Intent classification, response generation, confidence scoring |
+| Embeddings     | HuggingFace all-MiniLM-L6-v2 | Local, free text-to-vector conversion                          |
+| Vector DB      | ChromaDB                     | Persistent storage and similarity search                       |
+| Workflow       | LangGraph                    | Graph-based workflow orchestration                             |
+| Framework      | LangChain                    | LLM integration and document processing                        |
+| Frontend       | Streamlit                    | Web-based chat interface                                       |
+| PDF Processing | PyPDF                        | Document text extraction                                       |
 
 ---
 
