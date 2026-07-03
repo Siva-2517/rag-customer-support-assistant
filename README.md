@@ -160,9 +160,9 @@ What the container does:
 
 ## Documentation
 
-- [High-Level Design (HLD)](docs/HLD.md) — System architecture, component descriptions, technology choices
-- [Low-Level Design (LLD)](docs/LLD.md) — Module specifications, data structures, workflow design, error handling
-- [Technical Documentation](docs/Technical_Documentation.md) — Design decisions, trade-offs, testing strategy
+- [High-Level Design (HLD)](docs/HLD.pdf) — System architecture, component descriptions, technology choices
+- [Low-Level Design (LLD)](docs/LLD.pdf) — Module specifications, data structures, workflow design, error handling
+- [Technical Documentation](docs/Technical_Documentation.pdf) — Design decisions, trade-offs, testing strategy
 
 ---
 
